@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(196, 72%, 54%);
+    transition: background 0.5s;
+}
+
+main{
+   background: white;
+   padding: 20px;
+   border-radius: 12px;
+   text-align: center;
+
+}
+
+.contenedor{
+    background-color: hsl(196, 72%, 54%);
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+
+}
+
+.Fria{
+    background-color: rgb(0, 234, 255);
+}
+.Normal{
+    background-color: rgb(0, 255, 64);
+}
+.Caluroso{
+    background-color: rgb(255, 225, 0);
+}
+.Muycaliente{
+    background-color: rgb(255, 0, 0);
+}
